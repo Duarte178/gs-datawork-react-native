@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "DataWork Dashboard",
+    "slug": "datawork-dashboard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "newArchEnabled": true
+  }
+}
